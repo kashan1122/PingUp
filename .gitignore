@@ -1,0 +1,38 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.buildlog/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.idea/
+.vscode/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+*.iml
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.symlinks/
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+*.lock
+
+# APK / AAB / App outputs
+*.apk
+*.aab
+*.keystore
+
+# Misc
+.DS_Store
+*.log
+*.lock
+node_modules

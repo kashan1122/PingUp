@@ -1,0 +1,1 @@
+/Users/macbook/Projects/frontend/react_native/PingUp/android/app/build/intermediates/cxx/Debug/33x5c126/obj/x86
