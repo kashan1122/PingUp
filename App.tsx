@@ -11,6 +11,8 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from "react-native-safe-area-context";
+import ChatListScreen from "./src/screens/chat_list";
+import ChatScreen from "./src/screens/chat";
 
 function App() {
   const isDarkMode = useColorScheme() === "dark";
@@ -28,10 +30,11 @@ function AppContent() {
 
   return (
     <View style={styles.container}>
-      <NewAppScreen
+      <ChatScreen />
+      {/* <NewAppScreen
         templateFileName="App.tsx"
         safeAreaInsets={safeAreaInsets}
-      />
+      /> */}
     </View>
   );
 }
