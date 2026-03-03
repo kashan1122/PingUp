@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745631435220",
+    "project_id": "pingup-17707",
+    "storage_bucket": "pingup-17707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745631435220:android:c524ac1d5ace081719ee41",
+        "android_client_info": {
+          "package_name": "com.pingup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2NtRXXCNmWrNNAXjOWq9vNX_JL4t0IoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
